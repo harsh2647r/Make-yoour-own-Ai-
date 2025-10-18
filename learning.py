@@ -2,7 +2,7 @@ import requests
 
 url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent"
 
-api_key = "AIzaSyC1m0tE51CnUrQ9Pl4x7ttfQRJ_6cV0ymk"
+api_key = " Paste your keys here "
 
 
 headers = {
@@ -49,3 +49,4 @@ while True:
         print("⚠️ Error:", e)
         if hasattr(e, "response") and e.response is not None:
             print("Response:", e.response.text)
+
